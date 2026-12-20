@@ -20,6 +20,6 @@ docker run --rm \
   -v "$PWD":/workdir \
   -w /workdir \
   "$IMAGE" \
-  sh -c "latexmk -pdf -interaction=nonstopmode -halt-on-error -file-line-error -quiet '${JOB}.tex' && latexmk -c '${JOB}.tex'"
+  sh -c "latexmk -pdf -interaction=nonstopmode -halt-on-error -file-line-error '${JOB}.tex' && latexmk -c '${JOB}.tex'"
 
 echo "Built ${JOB}.pdf"
