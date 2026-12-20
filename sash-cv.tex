@@ -2,6 +2,7 @@
 % Sashwat's CV
 % Author : Sashwat K
 % Github : https://sashuu6.github.io/curriculum-vitae
+% Target : FAANG / large-scale software & infrastructure roles
 %------------------------
 
 \documentclass[a4paper,20pt]{article}
@@ -15,7 +16,6 @@
 \usepackage{enumitem}
 \usepackage[pdftex]{hyperref}
 \usepackage{fancyhdr}
-\usepackage{verbatim}
 
 \pagestyle{fancy}
 \fancyhf{}
@@ -61,20 +61,25 @@
 \newcommand{\resumeItemListStart}{\begin{itemize}}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
 
+% Bullet without bold label (FAANG-style impact lines)
+\newcommand{\resumeBullet}[1]{
+  \item\small{#1 \vspace{-2pt}}
+}
+
 %------------- CV STARTS HERE -------------
 \begin{document}
 
 %---------- Heading ----------
 \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
-  \textbf{{\LARGE Sashwat K}} \\ LinkedIn: \href{https://www.linkedin.com/in/sashwatk}{linkedin.com/in/sashwatk} & Email: \href{mailto:hi@sashwat.in}{hi@sashwat.in} \\
+  \textbf{{\LARGE Sashwat Karuvayil}} \\ LinkedIn: \href{https://www.linkedin.com/in/sashwatk}{linkedin.com/in/sashwatk} & Email: \href{mailto:hi@sashwat.in}{hi@sashwat.in} \\
   \href{https://sashwat.in}{Portfolio: sashwat.in} & \href{https://github.com/sashuu69}{GitHub: github.com/sashuu69} \\
-  Cloud Engineer | Backend Engineer | Confidential Computing
+  Bengaluru, India \textbar{} Software Engineer \textbar{} Cloud Infrastructure \textbar{} Systems \& Security
 \end{tabular*}
 
 %---------- Profile ----------
 \vspace{+5pt}
 \section{Profile}
-Results-driven systems engineer with \textbf{5+ years} of experience in \textbf{Cloud Infrastructure, DevOps Automation, and Confidential Computing}. Proven expertise in deploying scalable systems in the \textbf{IBM Cloud}, building \textbf{Terraform} modules, and implementing secure virtualization environments. Recognized multiple times for technical excellence and open source contributions.
+Results-driven systems engineer with \textbf{6+ years} of experience in \textbf{Cloud Infrastructure, DevOps Automation, and IBM Confidential Computing}. Lead Maintainer of the open-source projects \href{https://github.com/ibm-hyper-protect/contract-go}{\textbf{contract-go}}, \href{https://github.com/ibm-hyper-protect/contract-cli}{\textbf{contract-cli}}, \href{https://github.com/ibm-hyper-protect/terraform-provider-hpcr}{\textbf{terraform-provider-hpcr}}, \href{https://github.com/ibm-hyper-protect/contract-ui}{\textbf{contract-ui}}, and \href{https://github.com/ibm-hyper-protect/contract-manager}{\textbf{contract-manager}}. Built custom skills and a custom mode for \textbf{IBM Bob IDE} to generate IBM Confidential Computing contracts and \textbf{qcow2} images. Proven expertise in deploying scalable systems on \textbf{IBM Cloud}, building \textbf{Terraform} automation, and implementing secure virtualization environments, reducing OS image build time by \textbf{80\%} and customer deployment overhead by \textbf{70\%+}. Recognized multiple times for technical excellence and open source contributions, including IBM \textbf{TCAP Leader}.
 
 %---------- Experience ----------
 \vspace{+5pt}
@@ -88,8 +93,8 @@ Results-driven systems engineer with \textbf{5+ years} of experience in \textbf{
 					{LinuxONE Baremetal on VPC | IBM Cloud}
 					{\linebreak - Developed and maintained \textbf{SLES} and \textbf{RHEL} OS for \textbf{LinuxONE Baremetal on VPC (Virtual Private Cloud) for IBM Cloud}. \linebreak - Implemented \textbf{IBM Cloud zVSI (KVM on Z)} and LPAR supported images with automation to reduce building time by \textbf{80\%}. \linebreak - Developed \textbf{automation scripts} using \textbf{Python} for maintaining LinuxONE Baremetal. \linebreak - Enabled \textbf{SSC (Secure Service Container)} functionality for enhanced confidentiality in BareMetal infrastructure using \textbf{GoLang}. \linebreak - Mentored interns during project onboarding, helping them understand the architecture, development practices, and internal tools to enable effective contributions early in their tenure.}
 			\resumeItem
-					{Hyper Protect Virtual Server (HPVS), Hyper Protect Container Runtime for RedHat Virtualization Solutions (HPCR RHVS) | Confidential Computing}
-                    {\linebreak - Added features such as static IP assignment, contract expiration enforcement, structured log tagging through \textbf{SystemD} services, and \textbf{Bootloader} enhancements and a few more for enhancing customer experience. \linebreak - Designed and maintained open source \href{https://github.com/ibm-hyper-protect/terraform-provider-hpcr}{\textbf{Terraform provider for HPVS}}, reducing manual deployment overhead for customers. \linebreak - Added HPCR-RHVS support to IBM Cloud Infrastructure Center (ICIC) (OpenStack) \linebreak - Automated release operations, reducing DevOps overhead by \textbf{70\%}. \linebreak - Developed open-source \href{https://github.com/ibm-hyper-protect/contract-go}{\textbf{Go library}} and \href{https://github.com/ibm-hyper-protect/contract-cli}{\textbf{CLI tool}} developed to automate contract generation for customers. \linebreak - Proactively resolved customer complaints, improving satisfaction and adoption. \linebreak - Mentored new joiners in HPVS architecture and Terraform provider development, enabling them to contribute to feature implementation, debugging, and release workflows.}
+					{IBM Confidential Computing Container Runtime (CCRT), IBM Confidential Computing Container Runtime for Red Hat Virtualization Solutions (CCRV) | IBM Confidential Computing}
+                    {\linebreak - Added features such as static IP assignment, contract expiration enforcement, structured log tagging through \textbf{SystemD} services, and \textbf{Bootloader} enhancements and a few more for enhancing customer experience. \linebreak - Lead Maintainer of the open-source IBM Confidential Computing projects \href{https://github.com/ibm-hyper-protect/contract-go}{\textbf{contract-go}}, \href{https://github.com/ibm-hyper-protect/contract-cli}{\textbf{contract-cli}}, \href{https://github.com/ibm-hyper-protect/terraform-provider-hpcr}{\textbf{terraform-provider-hpcr}}, \href{https://github.com/ibm-hyper-protect/contract-ui}{\textbf{contract-ui}}, and \href{https://github.com/ibm-hyper-protect/contract-manager}{\textbf{contract-manager}}. \linebreak - Designed and maintained open source \href{https://github.com/ibm-hyper-protect/terraform-provider-hpcr}{\textbf{Terraform provider for CCRT}}, reducing manual deployment overhead for customers by \textbf{70\%+}. \linebreak - Added CCRV support to IBM Cloud Infrastructure Center (ICIC) (OpenStack) \linebreak - Automated release operations, reducing DevOps overhead by \textbf{70\%}. \linebreak - Developed open-source \href{https://github.com/ibm-hyper-protect/contract-go}{\textbf{Go library}} and \href{https://github.com/ibm-hyper-protect/contract-cli}{\textbf{CLI tool}} to automate contract generation for customers. \linebreak - Built open-source \href{https://github.com/ibm-hyper-protect/contract-manager}{\textbf{contract-manager}}, a \textbf{Go} service for the IBM Confidential Computing contract lifecycle with role-based access and cryptographic auditability, and \href{https://github.com/ibm-hyper-protect/contract-ui}{\textbf{contract-ui}}, an Electron desktop app for collaboratively building, signing, and verifying contracts. \linebreak - Built custom skills and a custom mode for \textbf{IBM Bob IDE} to generate IBM Confidential Computing contracts and \textbf{qcow2} images. \linebreak - Proactively resolved customer complaints, improving satisfaction and adoption. \linebreak - Mentored new joiners in CCRT architecture and Terraform provider development, enabling them to contribute to feature implementation, debugging, and release workflows.}
         \resumeItemListEnd
 
 	\vspace{+5pt}
@@ -138,79 +143,44 @@ Results-driven systems engineer with \textbf{5+ years} of experience in \textbf{
 	\resumeItemListEnd
     \resumeSubHeadingListEnd
 
+%---------- Open Source ----------
+\vspace{+5pt}
+\section{Selected Open Source}
+    \resumeSubHeadingListStart
+        \resumeSubItem
+            {IBM Confidential Computing (maintainer)}
+            {Confidential computing automation: \href{https://github.com/ibm-hyper-protect/terraform-provider-hpcr}{Terraform provider}, \href{https://github.com/ibm-hyper-protect/contract-go}{Go library}, \href{https://github.com/ibm-hyper-protect/contract-cli}{CLI}, \href{https://github.com/ibm-hyper-protect/contract-manager}{contract-manager}, \href{https://github.com/ibm-hyper-protect/contract-ui}{contract-ui}.}
+    \resumeSubHeadingListEnd
+
+%---------- Skills ----------
+\vspace{+5pt}
+\section{Technical Skills}
+    \resumeSubHeadingListStart
+        \resumeSubItem{Languages}{Go, Python, Bash, C}
+        \resumeSubItem{Systems \& Cloud}{Linux (RHEL/SLES), Docker, Terraform, Ansible, IBM Cloud, AWS, OpenStack, systemd, KVM, LPAR, zVSI}
+        \resumeSubItem{Focus Areas}{Cloud infrastructure, Infrastructure as Code, confidential computing, virtualization, platform automation, CI/CD (Jenkins), REST APIs}
+        \resumeSubItem{Practices}{Provider/API design, CLI tooling, secure workload isolation, open-source maintainership, mentoring}
+    \resumeSubHeadingListEnd
+
+%---------- Awards ----------
+\vspace{+5pt}
+\section{Honors and Awards}
+    \begin{itemize}[leftmargin=*,itemsep=1pt,topsep=0pt]
+        \item IBM \textbf{TCAP Leader} -- open-source IBM Confidential Computing stack ownership (terraform-provider-hpcr, contract-go, contract-cli)
+        \item IBM \textbf{TCAP} Significant Contributor (2025); \textbf{Growth Award} (2025); \textbf{QCAP} Q1 2025
+        \item IBM ISDL Team Award (2023) and Star of the Month (Oct 2022, Jan 2024)
+    \end{itemize}
+
 %---------- Education ----------
 \vspace{+5pt}
 \section{Education}
     \resumeSubHeadingListStart
         \resumeSubheading
             {College of Engineering Trivandrum}{Thiruvananthapuram, India}
-            {MCA; GPA: 7.0}{Aug 2017 -- Apr 2020}
+            {Master of Computer Applications (MCA)}{Aug 2017 -- Apr 2020}
         \resumeSubheading
             {Christ Nagar College}{Thiruvananthapuram, India}
-            {BCA; GPA: 7.2}{Jun 2014 -- May 2017}
-        \resumeSubheading
-            {Kendriya Vidyalaya AFS Akkulam}{Thiruvananthapuram, India}
-            {High School – Computer Science}{Apr 2012 -- Mar 2014}
-    \resumeSubHeadingListEnd
-
-%---------- Skills Summary ----------
-\vspace{+5pt}
-\section{Skills Summary}
-    \resumeSubHeadingListStart
-        \resumeSubItem{Languages}{Go, Python, Bash, C, Data Structures and Algorithms}
-        \resumeSubItem{DevOps \& Tools}{Terraform, Docker, Git, Jenkins}
-        \resumeSubItem{Infra \& Platforms}{Linux, Systemd, IBM Cloud, LPAR, zVSI, z/VM}
-        \resumeSubItem{Concepts}{Virtualization, Confidential Computing, Infrastructure as Code (IaC)}
-    \resumeSubHeadingListEnd
-
-%---------- Projects ----------
-\vspace{+5pt}
-\section{Projects}
-    \resumeSubHeadingListStart
-        \resumeSubItem
-            {Portfolio Website}
-            {A portfolio website anybody can use along with \textbf{Docker} and \textbf{Terraform} to generate temporary SSL certificates and host on \textbf{AWS}. Available at \href{https://github.com/sashuu69/portfolio-website}{GitHub - sashuu69/portfolio-website}.}
-        \resumeSubItem
-            {Fingerprint-based Exam Authentication System}
-            {Biometric verification system using \textbf{SecuGen} fingerprint sensor to prevent impersonation in exams. \textbf{Arduino} based handheld device for authenticating students and invigilators.}
-        \resumeSubItem
-            {IoT Water Level Indicator}
-            {Automated tank and garden watering system using moisture sensors and \textbf{NodeMCU}. Available at \href{https://github.com/sashuu69/iot-water-level-indicator}{GitHub - sashuu69/iot-water-level-indicator}.}
-        \resumeSubItem
-            {ATmega328P Production-Ready Board}
-            {Compact \textbf{Arduino} UNO-compatible board (SMD and DIP) with \textbf{Eagle Design} files. Available at \href{https://github.com/sashuu69/sph-mc-one}{GitHub - sashuu69/sph-mc-one}.}
-    \resumeSubHeadingListEnd
-
-%---------- Certifications ----------
-\vspace{+5pt}
-\section{Certifications}
-    \resumeSubHeadingListStart
-        \resumeSubItem{Go Programming (Golang): The Complete Developer's Guide, Udemy}{\href{https://www.udemy.com/certificate/UC-f8cd19eb-11ac-4bea-9b96-6ae0e4c3895b/}{View Certificate}}
-        \resumeSubItem{100 Days of Code: The Complete Python Pro Bootcamp for 2022, Udemy}{\href{https://www.udemy.com/certificate/UC-3b2d323f-3c3d-416b-be02-e5b760873b38/}{View Certificate}}
-        \resumeSubItem{Docker Mastery: with Kubernetes +Swarm from a Docker Captain, Udemy}{\href{https://www.udemy.com/certificate/UC-f6a7aa7c-8752-43ad-a89b-af78aebeba68/}{View Certificate}}
-    \resumeSubHeadingListEnd
-
-%---------- Awards ----------
-\vspace{+5pt}
-\section{Honors and Awards}
-    \begin{itemize}
-        \item Significant Contributor, IBM Technical Collaboration Achievement Program (\textbf{TCAP}) 2025 - \textbf{Open source} contributions towards terraform provider for hyper protect virtual servers
-        \item IBM Quarterly Cash Award Program (\textbf{QCAP}) Q1 2025 - For significant contributions towards Hyper Protect Virtual Servers (HPVS) and Z Virtual Server Instances (zVSI)
-        \item IBM ISDL Team Award March 2023 - For contributions towards LinuxOne Baremetal on IBM Cloud VPC 
-        \item IBM ISDL SDS \textbf{Star Of The Month} (Oct 2022 and Jan 2024) - For contributions towards LinuxOne Baremetal for VPC and Hyper Protect Virtual Servers
-        \item Star Performer, All India MCA Meet 2019 (NIT Trichy)
-    \end{itemize}
-
-%---------- Volunteer Experience ----------
-\vspace{+5pt}
-\section{Volunteer Experience}
-\resumeSubHeadingListStart
-    \resumeSubheading
-        {Internet of Things Lab, College of Engineering Trivandrum}{Thiruvananthapuram, India}
-        {Conducted workshops on Arduino, Raspberry Pi, BeagleBone, Python}{Oct 2018 -- Apr 2020}
-    \resumeSubheading
-        {RASA Hams - Ham Radio Community}{Thiruvananthapuram, India}
-        {Collaborated with local amateur radio enthusiasts for learning and experimentation}{Jan 2018 -- Present}
+            {Bachelor of Computer Applications (BCA)}{Jun 2014 -- May 2017}
     \resumeSubHeadingListEnd
 
 \end{document}

@@ -1,0 +1,41 @@
+name: Build CV
+
+on:
+  push:
+    branches:
+      - master
+    paths:
+      - sash-cv.tex
+      - build.sh
+      - .github/workflows/build-cv.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-cv-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Build sash-cv.pdf
+        run: bash ./build.sh
+
+      - name: Commit PDF to master
+        run: |
+          if git diff --quiet -- sash-cv.pdf; then
+            echo "sash-cv.pdf is unchanged."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sash-cv.pdf
+          git commit -m "chore: rebuild sash-cv.pdf"
+          git push origin HEAD:master
